@@ -1,5 +1,8 @@
 # JupyHop Development Guide
 
+[Issue tracking](ISSUE_TRACKING.md) records the internal tracker,
+GitHub issue mappings and recovery status.
+
 > **Status: 0.4.0 is published on uibcdf/main.** M0–M6 and the subsequent
 > session/diagnostic and automatic browser-access work have recorded acceptance.
 > See the [implementation report](36-04-implementation.md),
